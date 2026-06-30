@@ -36,6 +36,18 @@
             "imageWidth": 76
           }
         }
+      ],
+      [
+        "react-native-nano-icons",
+        {
+          "iconSets": [
+            {
+              "inputDir": "./assets/icons/nano",
+              "fontFamily": "NanoIcons",
+              "linking": "dynamic"
+            }
+          ]
+        }
       ]
     ],
     "experiments": {
